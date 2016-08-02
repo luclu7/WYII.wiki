@@ -1,0 +1,11 @@
+The API of WYII is simple to use : 
+
+## Call :  
+`http://whatyearisit.date/api.php`
+
+## Result : 
+
+The result is in JSON format : 
+`{"year":"2016"}`
+
+0 limits, you can do unlimited requests ! ;)
