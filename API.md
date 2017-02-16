@@ -6,6 +6,6 @@ The API of WYII is simple to use :
 ## Result : 
 
 The result is in JSON format : 
-`{"year":"2016"}`
+`{"year":"2017"}`
 
 0 limits, you can do unlimited requests ! ;)
