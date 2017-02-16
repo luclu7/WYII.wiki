@@ -1,7 +1,7 @@
 The API of WYII is simple to use : 
 
 ## Call :  
-`http://whatyearisit.date/api.php`
+`https://whatyearisit.date/api.php`
 
 ## Result : 
 
